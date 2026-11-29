@@ -114,7 +114,7 @@
     table.compare th, table.compare td { padding: 14px 20px; text-align: left; border-top: 1px solid var(--border); }
     table.compare thead th { border-top: 0; font-size: 15px; color: var(--muted); font-weight: 600; }
     table.compare th[scope="row"] { font-weight: 500; }
-    table.compare td { text-align: center; width: 22%; white-space: nowrap; }
+    table.compare td { text-align: center; width: 24%; }
     table.compare thead th.plan { text-align: center; width: 22%; }
     table.compare thead th.plan.pro { color: var(--link); }
     table.compare .yes { color: var(--link); font-weight: 700; }
@@ -223,7 +223,7 @@
     <section id="pricing">
       <div class="wrap">
         <h2>Free to start. Pro when you want the check-up.</h2>
-        <p class="section-lede">Free logs everything and never deletes your history. Pro unlocks the weekly check-up, full history, charts, diagnostics, widgets, exports and multiple homes.</p>
+        <p class="section-lede">Free logs everything and shows you the last 7 days. Pro unlocks the weekly check-up, your full history, every alert, charts, diagnostics, widgets, exports and multiple homes.</p>
         <div class="compare-wrap">
           <table class="compare">
             <caption>What's free, and what Pro adds</caption>
@@ -232,17 +232,19 @@
             </thead>
             <tbody>
               <tr><th scope="row">Logs every change from every accessory, any brand</th><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
-              <tr><th scope="row">History kept for good, never deleted</th><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
+              <tr><th scope="row">History kept<span class="note">30 days in iCloud</span></th><td>90 days on your devices</td><td>90 days on your devices</td></tr>
               <tr><th scope="row">iPhone, iPad and Mac, synced through your own iCloud</th><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Mac logging around the clock, with the window closed</th><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Private: no servers, no account, no tracking</th><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
-              <tr><th scope="row">Browse your history</th><td>Last 7 days</td><td>Everything</td></tr>
+              <tr><th scope="row">Browse your history</th><td>Last 7 days</td><td>All 90 days</td></tr>
+              <tr><th scope="row">Alerts</th><td>Offline alerts for up to 5 accessories</td><td>Every alert, with your own thresholds</td></tr>
               <tr><th scope="row">Weekly plain-English check-up</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Charts</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Thread &amp; Matter diagnostics</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Widgets</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
               <tr><th scope="row">Exports</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
-              <tr><th scope="row">Multiple homes</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
+              <tr><th scope="row">Homes</th><td>1</td><td>As many as you manage</td></tr>
+              <tr><th scope="row">Setup backup (PDF and JSON)</th><td><span class="no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="visually-hidden">Included</span></td></tr>
             </tbody>
           </table>
         </div>
@@ -262,7 +264,7 @@
         <details><summary>Do I need Homebridge or Home Assistant?</summary><p>No. Housecall works directly with the accessories in your Apple Home app, from any brand. Thread diagnostics are for Matter accessories.</p></details>
         <details><summary>Can it tell who turned something on?</summary><p>No, and it won't guess. HomeKit doesn't tell apps who or what made a change, or when an automation ran. Housecall says how it saw each change, never who made it.</p></details>
         <details><summary>Where is my data?</summary><p>On your devices and in your own private iCloud. Housecall has no servers and can't see your data. See the <a href="privacy.html">privacy policy</a>.</p></details>
-        <details><summary>What happens if I stop paying?</summary><p>Housecall keeps logging and keeps all your history. You'll see the last 7 days until you resubscribe, and then everything comes back.</p></details>
+        <details><summary>What happens if I stop paying?</summary><p>Housecall keeps logging, and nothing is deleted because Pro ended. You'll see the last 7 days until you resubscribe, and then your older history comes back.</p></details>
       </div>
     </section>
   </main>
