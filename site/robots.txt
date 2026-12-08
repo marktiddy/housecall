@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://housecall.marktiddy.co.uk/sitemap.xml

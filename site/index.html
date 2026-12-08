@@ -5,12 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Housecall: a check-up for your smart home</title>
   <meta name="description" content="Housecall keeps a complete history of your Apple Home and checks it every week for problems, in plain English. For iPhone, iPad and Mac.">
+  <link rel="canonical" href="https://housecall.marktiddy.co.uk/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Housecall">
+  <meta property="og:url" content="https://housecall.marktiddy.co.uk/">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Housecall: a check-up for your smart home">
   <meta property="og:description" content="A complete history of your Apple Home, and a weekly check-up that tells you what needs attention before it breaks.">
-  <meta property="og:image" content="images/icon.png">
-  <!-- Replace YOUR_APP_ID with the App Store ID once the app record exists (APP_STORE_LISTING.md). -->
-  <!-- <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID"> -->
+  <meta property="og:image" content="https://housecall.marktiddy.co.uk/images/icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="The Housecall app icon">
+  <meta name="twitter:card" content="summary">
+  <meta name="apple-itunes-app" content="app-id=6829226607">
   <link rel="icon" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Housecall",
+    "alternateName": "Housecall - Home Health Logger",
+    "description": "Housecall keeps a complete history of your Apple Home and checks it every week for problems, in plain English. For iPhone, iPad and Mac.",
+    "url": "https://housecall.marktiddy.co.uk/",
+    "downloadUrl": "https://apps.apple.com/app/housecall-home-health-logger/id6829226607",
+    "image": "https://housecall.marktiddy.co.uk/images/icon.png",
+    "screenshot": ["https://housecall.marktiddy.co.uk/images/iphone-1-checkup.jpg", "https://housecall.marktiddy.co.uk/images/mac-1-checkup.png"],
+    "operatingSystem": "iOS, iPadOS, macOS",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+    "author": { "@type": "Person", "name": "Mark Tiddy" }
+  }
+  </script>
   <style>
     :root {
       --brand: #0F766E;
@@ -67,6 +93,7 @@
     .hero h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1.05; margin: 16px 0; letter-spacing: -0.02em; }
     .hero p.lede { font-size: 21px; color: #E6FFFB; max-width: 34em; }
     .brand { display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 22px; }
+    img { height: auto; }
     .brand img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
     .cta { display: flex; gap: 14px; flex-wrap: wrap; margin: 28px 0 56px; }
     .button {
@@ -150,19 +177,19 @@
   <header class="hero">
     <div class="wrap">
       <div>
-        <div class="brand"><img src="images/icon.png" alt="" width="64" height="64">Housecall</div>
+        <div class="brand"><img src="images/icon-128.png" alt="" width="64" height="64">Housecall</div>
         <h1>A check-up for your smart home.</h1>
         <p class="lede">Housecall keeps a complete history of your Apple Home and checks it every week, telling you in plain English what needs attention before it breaks.</p>
         <div class="cta">
-          <!-- Replace with Apple's official "Download on the App Store" badge and your App Store link. -->
-          <a class="button" href="https://apps.apple.com/us/developer/mark-tiddy/id1387964564">Download on the App Store</a>
+          <!-- Replace with Apple's official "Download on the App Store" badge. -->
+          <a class="button" href="https://apps.apple.com/app/housecall-home-health-logger/id6829226607">Download on the App Store</a>
           <a class="button secondary" href="#features">See what it does</a>
         </div>
         <p class="platforms">iPhone · iPad · Mac. One purchase covers all three. Free to start.</p>
       </div>
       <div class="hero-shot">
-        <img src="images/iphone-1-checkup.jpg" alt="The weekly check-up on iPhone: 3 things need attention, starting with a thermostat that drops off most nights around 2am." width="270">
-        <img src="images/iphone-5-checkup-dark.jpg" alt="The same check-up in dark mode." width="270">
+        <img src="images/iphone-1-checkup.jpg" alt="The weekly check-up on iPhone: 3 things need attention, starting with a thermostat that drops off most nights around 2am." width="506" height="1100" fetchpriority="high">
+        <img src="images/iphone-5-checkup-dark.jpg" alt="The same check-up in dark mode." width="506" height="1100">
       </div>
     </div>
   </header>
@@ -192,7 +219,7 @@
           <p class="quote">“Garage Door Sensor battery fell from 24% to 14% this week. At that rate it will run out in about 6 days.”</p>
           <p class="quote">“Your Mac wasn't logging for 14 hours this week, mostly while asleep.”</p>
         </div>
-        <img class="phone" src="images/iphone-4-thermostat.jpg" alt="An accessory's history: a reachability bar showing nightly drop-offs, and a week of temperature readings.">
+        <img class="phone" src="images/iphone-4-thermostat.jpg" width="506" height="1100" loading="lazy" decoding="async" alt="An accessory's history: a reachability bar showing nightly drop-offs, and a week of temperature readings.">
       </div>
     </section>
 
@@ -200,13 +227,13 @@
       <div class="wrap">
         <h2>Built for the Mac, too.</h2>
         <p class="section-lede">Three columns, keyboard shortcuts, multiple windows and a menu-bar item. Ideal for a Mac that's always on.</p>
-        <img class="shot" src="images/mac-1-checkup.png" alt="Housecall on the Mac: the sidebar, the weekly check-up, and the thermostat's history side by side." width="1600">
+        <img class="shot" src="images/mac-1-checkup.png" alt="Housecall on the Mac: the sidebar, the weekly check-up, and the thermostat's history side by side." width="1600" height="1000" loading="lazy" decoding="async">
       </div>
     </section>
 
     <section class="alt">
       <div class="wrap split">
-        <img class="phone" src="images/iphone-3-network.jpg" alt="The Network screen: a map of Thread routers and the devices under each, with signal strength.">
+        <img class="phone" src="images/iphone-3-network.jpg" width="506" height="1100" loading="lazy" decoding="async" alt="The Network screen: a map of Thread routers and the devices under each, with signal strength.">
         <div>
           <h2>See inside your Thread network.</h2>
           <p class="section-lede">Matter accessories share diagnostics that the Home app never shows.</p>
