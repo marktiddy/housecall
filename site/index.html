@@ -158,8 +158,25 @@
     footer { padding: 40px 0 60px; color: var(--muted); font-size: 15px; border-top: 1px solid var(--border); }
     footer a { display: inline-block; padding: 4px 2px; }
     footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    /* Notice banner: dark amber text on pale amber, 7:1+ in both schemes. */
+    .notice { background: #FEF3C7; color: #78350F; border-bottom: 1px solid #F59E0B; font-size: 16px; }
+    .notice .wrap { display: flex; gap: 12px; align-items: flex-start; padding-top: 14px; padding-bottom: 14px; }
+    .notice p { margin: 0; }
+    .notice a { color: #78350F; font-weight: 600; }
+    .notice a:focus-visible { outline-color: #78350F; }
+    .notice .icon { font-size: 20px; line-height: 1.4; }
+    @media (prefers-color-scheme: dark) {
+      .notice { background: #3B2A06; color: #FDE68A; border-bottom-color: #B45309; }
+      .notice a { color: #FDE68A; }
+      .notice a:focus-visible { outline-color: #FDE68A; }
+    }
+    .releases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .releases .card h3 { margin-top: 0; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .releases ul { margin: 12px 0 0; padding-left: 20px; color: var(--muted); }
+    .releases li { margin: 8px 0; }
+    .releases li strong { color: var(--text); font-weight: 600; }
     @media (max-width: 860px) {
-      .hero .wrap, .split, .grid, .pricing { grid-template-columns: 1fr; }
+      .hero .wrap, .split, .grid, .pricing, .releases { grid-template-columns: 1fr; }
       .hero-shot img { width: 44%; }
       section { padding: 56px 0; }
       table.compare th, table.compare td { padding: 12px 14px; }
@@ -174,6 +191,12 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <aside class="notice" aria-label="Notice about in-app purchases">
+    <div class="wrap">
+      <span class="icon" aria-hidden="true">⚠️</span>
+      <p><strong>Buying Housecall Pro needs version 1.2 or later.</strong> In earlier versions the upgrade screen can stay on “Loading plans…” and purchases don't go through. Update Housecall from the App Store, then try again. <a href="#whats-new">See what's new in 1.2</a></p>
+    </div>
+  </aside>
   <header class="hero">
     <div class="wrap">
       <div>
@@ -284,6 +307,41 @@
       </div>
     </section>
 
+    <section id="whats-new">
+      <div class="wrap">
+        <h2>What's new</h2>
+        <p class="section-lede">The latest changes to Housecall on iPhone, iPad and Mac.</p>
+        <div class="releases">
+          <div class="card featured">
+            <h3>Version 1.2 <span class="badge">Latest</span></h3>
+            <ul>
+              <li><strong>In-app purchases fixed.</strong> The upgrade screen no longer gets stuck on “Loading plans…”. If the App Store can't be reached, you'll see a Try Again button instead.</li>
+              <li><strong>Choose how long to wait</strong> before you're told the station has stopped logging, from 30 minutes to 2 days (24 hours by default). It's in Settings › Alerts.</li>
+              <li><strong>A Mac with its display off keeps logging.</strong> Turning off the display or locking the screen no longer pauses the station.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Version 1.1</h3>
+            <ul>
+              <li><strong>A more reliable widget.</strong> It no longer says the station has stopped logging when it's fine, or asks for Pro on a device that already has it.</li>
+              <li><strong>Fewer false “No word from” alerts</strong> on iPhone when the station is logging normally.</li>
+              <li><strong>Clearer low-battery alerts.</strong> The percentage in notifications now shows correctly, and the help explains sensors that report a low battery on and off.</li>
+              <li><strong>Clearer upgrade screen</strong>, which now says Pro keeps up to 90 days of history.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Version 1.0</h3>
+            <ul>
+              <li><strong>The first release:</strong> a complete history of your Apple Home, a weekly plain-English check-up, alerts, and Thread &amp; Matter diagnostics.</li>
+              <li><strong>Lock and door charts</strong> showing how long each lock was locked and each door was open.</li>
+              <li><strong>More devices recognised</strong>, including speakers, TVs, Apple TV and more cameras.</li>
+              <li><strong>One notification per problem</strong>, even when two stations are logging.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="alt" id="faq">
       <div class="wrap">
         <h2>Questions</h2>
@@ -299,7 +357,7 @@
   <footer>
     <div class="wrap">
       <span>© 2026 Mark Tiddy. Apple, HomeKit, iPhone, iPad and Mac are trademarks of Apple Inc. Housecall isn't made by Apple.</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="mailto:support@marktiddy.co.uk">Contact</a></span>
+      <span><a href="#whats-new">What's new</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:support@marktiddy.co.uk">Contact</a></span>
     </div>
   </footer>
 </body>
